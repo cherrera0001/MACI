@@ -17,6 +17,7 @@ const SALIDA = path.join(RAIZ, "public");
 const PUBLICAR = [
   ["01_CONCEPTOS/visual", (n) => !n.startsWith("_")],
   ["02_REFERENCIA", (n) => n === "clase6_regresion.html"],
+  ["03_CASOS_ESTUDIO", (n) => n === "northretail_tarea2.html"],
   ["04_EJERCICIOS", (n) => n.endsWith(".html")],
   ["04_EJERCICIOS/assets", () => true],
   ["04_EJERCICIOS/guias", () => true],
