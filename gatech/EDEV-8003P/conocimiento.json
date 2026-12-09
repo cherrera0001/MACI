@@ -620,6 +620,27 @@
       "consulta": "2026-12-09"
     },
     {
+      "id": "KB-PER-01",
+      "titulo": "Perfiles y startups con enlace comprobado",
+      "categoria": "red",
+      "tipo": "hecho",
+      "estado": "documentado",
+      "fecha": "2026-12-09",
+      "sector": "emprendimiento",
+      "fuente": "Tabla #perfiles de esta guía. Cada URL se abrió el 9 de diciembre de 2026.",
+      "url": "https://pre-conscious.com",
+      "texto": "Alfredo Nárez: LinkedIn y Pre-Conscious AI (pre-conscious.com y la página de empresa). Alex Rhodeen: LinkedIn, la página de Kanga y su texto en el ATDC; CorgiMaps lo nombra asesor en 2026, no fundador. Brandy Nagel: LinkedIn y el sitio del Food and Beverage Accelerator. Nakia Melecio: ficha de comercialización y VentureLab, sin LinkedIn personal. Methotic: methotic.ai. Blu: el repositorio y el prototipo. Taesoo Kim: taesoo.kim, sslab-gatech y crs-codex. La búsqueda de esta página solo mira fichas: por eso esta ficha existe, para que el nombre de la startup aparezca al buscar.",
+      "limitacion": "No es el portafolio de VentureLab. No hay perfiles personales de Methotic contrastados aquí. El año de la compra de Kanga queda en 2016 según el ATDC y en 2017 según CorgiMaps.",
+      "confianza": "Alta para las URL que respondieron. El cargo de Brandy no se unifica: LinkedIn dice co-director y la nota de EI2 del 20 de julio de 2026 dice assistant director.",
+      "relaciones": [
+        "KB-NAK-01",
+        "KB-IND-01",
+        "KB-BLU-01",
+        "KB-CIB-02"
+      ],
+      "consulta": "2026-12-09"
+    },
+    {
       "id": "KB-NET-02",
       "titulo": "ISACA y laboratorios: organizaciones, no contactos",
       "categoria": "red",
