@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Datito | NorthRetail, pregunta por pregunta</title>
+<style>
+:root{color-scheme:light;--ink:#182628;--muted:#4a5b60;--paper:#f4f7f5;--line:#d8e6df;--accent:#12664f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:950px;margin:auto;padding:32px 20px 52px}
+header,section{background:white;border:1px solid var(--line);border-radius:16px;padding:20px 25px;margin:0 0 15px}header{border-top:5px solid var(--accent)}h1{font-size:clamp(1.65rem,4vw,2.6rem);margin:.2em 0}h2{font-size:1.2rem;margin:0 0 .5em}p{margin:.45em 0}small,.muted{color:var(--muted)}a{color:var(--accent)}summary{font-weight:650;cursor:pointer;padding:.42rem 0}details{border-top:1px solid var(--line);padding-top:.25rem;margin-top:.4rem}details p{padding:0 .2rem .5rem}strong{color:#104d3d}.pending{color:#80520d}code{overflow-wrap:anywhere}footer{padding:.3rem .2rem}
+
+/* NorthRetail: componentes visuales sin dependencias externas */
+.nr-nav{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.8rem}
+.nr-nav a{padding:.25rem .6rem;border:1px solid var(--line);border-radius:.45rem;text-underline-offset:.15em}
+.nr-chart,.nr-lab{margin:1rem 0;padding:clamp(.8rem,3vw,1.3rem);border:1px solid var(--line);border-radius:12px;background:#fcfefd}
+.nr-chart h3,.nr-lab h3{font-size:1.05rem;margin:0 0 .3rem}.nr-chart figcaption{border-top:1px solid var(--line);margin-top:.85rem;padding-top:.35rem}
+.nr-bars{padding:0;list-style:none;display:grid;gap:.65rem}.nr-bars li{display:grid;grid-template-columns: minmax(0,1fr) auto;gap:.15rem .65rem}
+.nr-value{text-align:right;font-variant-numeric:tabular-nums}.nr-value small{display:block}
+.nr-track{grid-column:1/-1;height:.65rem;border-radius:9px;background:#e8efec;overflow:hidden}.nr-track span{display:block;background:#40698c;height:100%}.nr-accent .nr-track span{background:#157356}
+.nr-svg{display:block;width:100%;max-width:600px;margin:.8rem auto 0}.nr-svg text{font:12px system-ui,sans-serif;fill:#384b50}
+.nr-key,.nr-controls{display:flex;flex-wrap:wrap;gap:.65rem 1rem}.nr-key i{display:inline-block;width:1.35rem;border-top:3px solid #157356;margin-right:.3rem;vertical-align:middle}.nr-key i.nr-dash{border-top:3px dashed #285c96}
+.nr-data table{width:100%;border-collapse:collapse;text-align:left}.nr-data th,.nr-data td{padding:.3rem .5rem;border-bottom:1px solid var(--line)}.nr-data caption{text-align:left}
+.nr-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,172px),1fr));gap:.6rem;margin:.75rem 0}.nr-steps div{border-left:4px solid #157356;background:#edf6f1;padding:.55rem .7rem;border-radius:4px}
+.nr-controls label{display:grid;gap:.2rem}.nr-controls input{font:inherit;width:min(12rem,100%);padding:.35rem;border-radius:5px;border:1px solid #749288}.nr-lab output{font-variant-numeric:tabular-nums}
+@media print{.nr-nav,.nr-controls{display:none}.nr-chart{break-inside:avoid}}
+
+/* v2: código, fórmulas (MathML nativo) e imágenes, sin dependencias externas */
+h3{font-size:1.05rem;margin:1.1rem 0 .35rem}
+math[display="block"]{display:block;overflow-x:auto;margin:.8rem 0;padding:.6rem .4rem;background:#f7fbf9;border-radius:8px;font-size:1.08rem}
+.nr-code{margin:.8rem 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fbfcfc}
+.nr-code-t{font:600 .82rem system-ui,sans-serif;color:var(--muted);padding:.4rem .75rem;border-bottom:1px solid var(--line);background:#eef5f1}
+.nr-code pre{margin:0;padding:.75rem;overflow-x:auto;font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.nr-img{display:block;max-width:100%;height:auto;margin:.6rem auto;border-radius:6px}
+.nr-data{overflow-x:auto}.nr-data table{font-size:.88rem;font-variant-numeric:tabular-nums}.nr-data td{text-align:right}
+/*PYG*/
+
+a.gl{color:inherit;text-decoration:underline dotted var(--accent);text-underline-offset:.18em;cursor:help;background:#eef7f2;border-radius:3px;padding:0 .1em}a.gl:hover{background:#d9efe4}
+.nr-q h4{font-size:.98rem;margin:1.1rem 0 .25rem;color:#104d3d;border-left:4px solid var(--accent);padding-left:.55rem}.nr-q{border-left:1px solid var(--line);padding-left:.9rem;margin-left:.1rem}
+.nr-ej{background:#fff9e8;border:1px solid #efdca5;border-radius:8px;padding:.5rem .75rem}
+.nr-gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.55rem;margin:.6rem 0}.nr-gl .gl-item{border:1px solid var(--line);border-radius:8px;padding:.45rem .65rem;background:#fcfefd}.nr-gl dt{font-weight:700;color:#104d3d}.nr-gl dd{margin:.15rem 0 0;font-size:.92rem}.nr-gl .gl-item:target{outline:3px solid #e0b000;background:#fff9e8}
+section h3{margin-top:1.4rem;font-size:1.12rem;border-top:2px solid var(--line);padding-top:.8rem}
+.nr-q ol,.nr-q ul,section>ul{padding-left:1.3rem}.nr-q math{font-size:1.08em}.nr-q h3{margin-top:0}
+</style></head>
+<body><main>
+<header><small>DATITO · CASO DE ESTUDIO · TAREA 2 NORTHRETAIL</small>
+<h1>Predecir ventas sin adivinar</h1>
+<p><strong>La pregunta:</strong> ¿cuánto va a vender cada departamento de cada tienda en las próximas 26 semanas, y qué mueve esa venta?</p>
+<p><strong>Para quién es:</strong> para alguien que no sabe estadística ni machine learning. Cada palabra técnica está en el <a href="#glosario">glosario</a> y se enlaza la primera vez que aparece; cada pregunta sigue el mismo orden (a–h), con un ejemplo hecho a mano. Empieza por el <a href="#resumen">resumen ejecutivo</a> y <a href="#como-leer">cómo leer esta página</a>.</p>
+<nav class="nr-nav" aria-label="Navegación de estudio"><!--NAV--></nav>
+</header>

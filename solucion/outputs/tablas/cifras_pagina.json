@@ -1,0 +1,124 @@
+{
+ "union_solo_fecha_filas": 15510015,
+ "union_solo_fecha_ventas": 248331363093.0,
+ "union_filas": {
+  "train": 344667,
+  "test": 76903,
+  "apilado\ntrain+test": 421570,
+  "unir\nexógenas": 421570,
+  "unir\ntiendas": 421570,
+  "maestro\nfinal": 421570
+ },
+ "union_ventas": {
+  "train original": 5518474735.4,
+  "tras unir exógenas": 5518474735.4,
+  "tras unir tiendas": 5518474735.4,
+  "maestro (train)": 5518474735.4
+ },
+ "claves_dup_exo": 0,
+ "negativas": 1017,
+ "ceros": 62,
+ "neg_top": {
+  "47": 214,
+  "18": 132,
+  "54": 120,
+  "19": 75,
+  "94": 71,
+  "49": 50,
+  "80": 49,
+  "78": 32
+ },
+ "neg_pct_dep47": 38.628158844765345,
+ "t10d72_mediana": 127450.66,
+ "t10d72_top": [
+  [
+   "2010-11-26",
+   693099.36
+  ],
+  [
+   "2011-11-25",
+   630999.19
+  ]
+ ],
+ "t12d47_n": 20,
+ "t12d47_neg": 12,
+ "t12d47_cero": 1,
+ "imputacion_pct": {
+  "Promo_1": {
+   "valor registrado": 21.52,
+   "cero imputado antes del 2011-11-11": 78.38,
+   "cero imputado desde el 2011-11-11": 0.1
+  },
+  "Promo_2": {
+   "valor registrado": 19.17,
+   "cero imputado antes del 2011-11-11": 78.38,
+   "cero imputado desde el 2011-11-11": 2.45
+  },
+  "Promo_3": {
+   "valor registrado": 19.92,
+   "cero imputado antes del 2011-11-11": 78.38,
+   "cero imputado desde el 2011-11-11": 1.7
+  },
+  "Promo_4": {
+   "valor registrado": 19.26,
+   "cero imputado antes del 2011-11-11": 78.38,
+   "cero imputado desde el 2011-11-11": 2.36
+  },
+  "Promo_5": {
+   "valor registrado": 21.62,
+   "cero imputado antes del 2011-11-11": 78.38,
+   "cero imputado desde el 2011-11-11": 0.0
+  }
+ },
+ "filas_train_antes_corte_pct": 78.37651994533854,
+ "nulos_exo_pct": {
+  "Promo_1": 50.77,
+  "Promo_2": 64.33,
+  "Promo_3": 55.89,
+  "Promo_4": 57.7,
+  "Promo_5": 50.55
+ },
+ "tipos_semana": {
+  "Normal": {
+   "total": 46260147.04,
+   "filas": 2943.2924528301887,
+   "n_sem": 106.0,
+   "por_fila": 15717.142547461608
+  },
+  "Labor Day": {
+   "total": 46198812.685,
+   "filas": 2947.5,
+   "n_sem": 2.0,
+   "por_fila": 15673.897433418151
+  },
+  "Super Bowl": {
+   "total": 48560759.446666665,
+   "filas": 2965.0,
+   "n_sem": 3.0,
+   "por_fila": 16377.996440697021
+  },
+  "Thanksgiving": {
+   "total": 66207304.25,
+   "filas": 2979.5,
+   "n_sem": 2.0,
+   "por_fila": 22220.944537674106
+  },
+  "Navidad (marcada)": {
+   "total": 43237490.019999996,
+   "filas": 2973.0,
+   "n_sem": 2.0,
+   "por_fila": 14543.38715775311
+  },
+  "Previa a Navidad (no marcada)": {
+   "total": 78964828.455,
+   "filas": 2991.5,
+   "n_sem": 2.0,
+   "por_fila": 26396.39928296841
+  }
+ },
+ "navidad_pares": {
+  "pares_comunes": 2975,
+  "previa_2011_12_23": 76981271.14,
+  "marcada_2011_12_30": 46042209.76
+ }
+}
