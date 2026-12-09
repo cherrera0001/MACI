@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- datito:template:v1 -->
+<title>Inmersión Georgia Tech · 7–11 diciembre 2026 · Datito</title>
+<style>
+  :root{--tinta:#1a1a1a;--suave:#666;--linea:#d8d8d8;--fondo:#faf9f7;
+        --azul:#2563eb;--rojo:#dc2626;--verde:#059669;--ambar:#d97706;--morado:#7c3aed}
+  *{box-sizing:border-box}
+  body{margin:0;padding:2rem 1rem;background:var(--fondo);color:var(--tinta);
+       font:16px/1.7 "Segoe UI",system-ui,sans-serif}
+  main{max-width:900px;margin:0 auto}
+  h1{font-size:1.7rem;margin:0 0 .3rem}
+  h2{font-size:1.2rem;margin:2.6rem 0 .7rem;padding-top:1.3rem;border-top:1px solid var(--linea)}
+  h3{font-size:1rem;margin:1.6rem 0 .4rem;color:#374151}
+  .sub{color:var(--suave);margin:0 0 2rem}
+  table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.9rem 0}
+  th,td{border:1px solid var(--linea);padding:.5rem .65rem;text-align:left;vertical-align:top}
+  th{background:var(--fondo);font-weight:600}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  code{background:#f1f0ee;padding:.1rem .35rem;border-radius:4px;font-size:.9em}
+  .cita{border-left:3px solid var(--verde);background:#f0fdf4;padding:.9rem 1.1rem;margin:1.1rem 0;font-style:italic}
+  .cita .f{display:block;font-style:normal;font-size:.8rem;color:var(--suave);margin-top:.5rem}
+  .clave{background:#eff6ff;border-left:3px solid var(--azul);padding:.85rem 1.1rem;margin:1.1rem 0}
+  .nota{background:#fffbeb;border-left:3px solid var(--ambar);padding:.85rem 1.1rem;margin:1.1rem 0;font-size:.94rem}
+  .peligro{background:#fef2f2;border-left:3px solid var(--rojo);padding:.85rem 1.1rem;margin:1.1rem 0}
+  .tension{background:#f5f3ff;border-left:3px solid var(--morado);padding:.85rem 1.1rem;margin:1.1rem 0;font-size:.94rem}
+  .dist{background:#eef2ff;border:1px dashed #6366f1;border-radius:7px;padding:.7rem 1rem;margin:.9rem 0}
+  .simb{font-size:.88rem}
+  .simb td:first-child{font-family:ui-monospace,monospace;font-weight:700;white-space:nowrap;width:1%}
+  .rol{font-size:.68rem;font-weight:700;padding:.12rem .45rem;border-radius:20px;white-space:nowrap}
+  .r-dato{background:#dbeafe;color:#1e40af}
+  .r-aprende{background:#d1fae5;color:#065f46}
+  .r-decide{background:#fce7f3;color:#9d174d}
+  .met{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem;margin-top:1rem}
+  .met div{background:var(--fondo);border-radius:8px;padding:.75rem .5rem;text-align:center}
+  .met .n{font-size:1.4rem;font-weight:700;font-variant-numeric:tabular-nums}
+  .met .e{font-size:.7rem;color:var(--suave);text-transform:uppercase;letter-spacing:.04em;margin-top:.2rem}
+  .lbl{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--suave);margin:1.1rem 0 .25rem}
+  .repreg{background:#1a1a1a;color:#f5f5f4;border-radius:8px;padding:1rem 1.2rem;margin:1.3rem 0}
+  .repreg strong{color:#fbbf24}
+  .fuente{font-size:.76rem;color:var(--suave);font-family:ui-monospace,Consolas,monospace}
+  .panel{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:1.2rem;margin:1.2rem 0}
+  .ecu{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:1.1rem 1.3rem;margin:1rem 0}
+  .ecu .f{font-family:ui-monospace,monospace;font-size:1.05rem;text-align:center;
+          padding:.8rem;background:var(--fondo);border-radius:8px;margin-bottom:.8rem}
+  ol.pasos{margin:.4rem 0 0 1.1rem;padding:0}
+  ol.pasos li{margin-bottom:.4rem}
+  details{background:#fff;border:1px solid var(--linea);border-radius:9px;padding:.9rem 1.2rem;margin:.7rem 0}
+  summary{cursor:pointer;font-weight:600;color:var(--azul);list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary:before{content:"▸ ";font-weight:700}
+  details[open] summary:before{content:"▾ "}
+  details[open] summary{margin-bottom:.7rem}
+  details.resp{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:.6rem 1rem;margin:.6rem 0 1rem}
+  details.resp summary{cursor:pointer;font-weight:700;color:#065f46}
+  footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--linea);color:var(--suave);font-size:.85rem}
+  @media(max-width:640px){body{overflow-wrap:break-word;padding:1rem .75rem}}
+</style>
+</head>
+<body>
+<main>
+<!-- datito:nav:inicio -->
+<!-- datito:nav:fin -->
+
+<h1>Inmersión Georgia Tech, 7 al 11 de diciembre de 2026</h1>
+<p class="sub">UdeC · MIET y Magíster en Ciencia de Datos para la Innovación · curso EDEV-8003P-C02 · horario de Atlanta</p>
+
+<div class="clave">
+  <strong>Qué vas a poder hacer al cerrar esta página.</strong>
+  Llegar el miércoles 9 a Centergy a las 8:00 con cuatro frases dichas en voz alta, distinguir lo que se presenta a las 8:30 de lo que se presenta el viernes, y saber en qué puerta estás si tu track se separa por la tarde.
+</div>
+
+<div class="grafo">
+  <span class="n">Lun 7 · ya pasó</span> →
+  <span class="n">Mar 8 · ya pasó</span> →
+  <span class="n aqui">Mié 9 · 8:30</span> →
+  <span class="n">Jue 10 · prototipo</span> →
+  <span class="n">Vie 11 · panel</span>
+</div>
+
+<p class="fuente">Base: Centergy One, 75 Fifth Street NW, Atlanta. El programa lo organiza EI2, el brazo de vinculación con empresas de Georgia Tech. En el viaje van 14 estudiantes, unos 4 equipos de 3 o 4. Coordinador en Chile: Matías.</p>
+
+<h2 id="para-que">1 · Para qué es la semana</h2>
+<p>La agenda lo plantea en tres capas, no como un tour:</p>
+<ol class="pasos">
+  <li><strong>Organización.</strong> Qué significa innovar dentro de una empresa y cómo se implementa.</li>
+  <li><strong>Método.</strong> Las prácticas que usan startups y áreas de innovación, aplicadas a un proyecto mientras estás en Atlanta.</li>
+  <li><strong>Persona.</strong> El oficio de emprender: descubrir clientes, presentar, prototipar y cerrar con un pitch.</li>
+</ol>
+<p>El énfasis declarado es el intraemprendimiento: volver a la organización como alguien que puede crear y sostener innovación, no solo como visitante. Cada día se reportan hallazgos de descubrimiento de clientes. Los entregables del viaje son entrevistas, un registro de descubrimiento, el Business Model Canvas y las presentaciones de lo aprendido.</p>
+<div class="nota">
+  La orientación del 2 de noviembre pide el <strong>lado derecho del Business Model Canvas en inglés</strong>. En el canvas de Osterwalder ese lado es el del cliente: relaciones, canales, segmentos e ingresos. El proyecto va ligado a un Objetivo de Desarrollo Sostenible, como startup o como proyecto dentro de una organización. La lista de personas por entrevistar era de 5 a 10.
+</div>
+
+<h2 id="ahora">2 · Esta noche, antes del miércoles</h2>
+<div class="peligro">
+  <strong>El martes ya terminó.</strong> A las 8:15 del miércoles solo hay un repaso de quince minutos. El bloque que hay que preparar es el de las <strong>8:30 a las 9:15</strong>: habilidades de presentación y presentaciones de equipo, con Brandy Nagel y Vivi Montenegro. No es el pitch ante el panel. Ese es el viernes, de 11:10 a 12:00.
+</div>
+<p>El martes por la tarde el trabajo fue conocer al cliente. El miércoles a las 8:30 el equipo cuenta qué encontró. Una persona habla. En el cuadernillo de Nakia los roles rotan: quien cronometra, quien escribe, quien reporta y quien pregunta «¿quién lo dice?». Para mañana, el que reporta habla y el resto anota la pregunta que les hagan.</p>
+
+<div class="lbl">Cuatro frases, en este orden</div>
+<ol class="pasos">
+  <li>El cliente: cargo, tipo de organización, quién paga y quién usa.
+    <br><span class="fuente">Our customer is a [role] at a [type of organization]. [Who] pays. [Who] uses it.</span></li>
+  <li>El problema con un número, y si ese número es evidencia o supuesto.
+    <br><span class="fuente">They spend / lose about [$X] because [problem]. This number is an assumption. / We heard this in an interview on Tuesday.</span></li>
+  <li>Qué se comprobó el martes y qué sigue abierto.
+    <br><span class="fuente">On Tuesday we verified [X]. We still do not know [Y].</span></li>
+  <li>El paso siguiente, concreto.
+    <br><span class="fuente">Our next step is [another interview / a paid-pilot question / …].</span></li>
+</ol>
+
+<div class="repreg">
+  <strong>Frase de valor, si el equipo llenó la hoja de Nakia.</strong><br>
+  For [specific customer] who [spends / loses $X], our [solution] delivers [$Y] compared with [status quo].
+</div>
+<p>En español: para [cliente concreto] que gasta o pierde [$X], nuestra [solución] entrega [$Y] comparado con [seguir como están]. El cuadernillo pide que un cliente pudiera repetir esa frase a su jefatura. Si el número no tiene fuente, se dice que es un supuesto. Inventar un número y presentarlo como dato es el error que el propio taller marca.</p>
+
+<p><strong>¿Qué se presenta a las 8:30, y qué se guarda para el viernes?</strong></p>
+<details class="resp">
+  <summary>Respuesta correcta y cómo se resuelve</summary>
+  <p><strong>Respuesta:</strong> a las 8:30 se reporta el descubrimiento de clientes del martes. El pitch ante el panel es el viernes 11, de 11:10 a 12:00.</p>
+  <p><strong>Resolución:</strong> la agenda del paquete de bienvenida nombra el bloque del miércoles «Presentation Skills / Team Presentations». El viernes se llama «Final Team Presentations (Panel)», después de una clase de pitch y de una hora de preparación. El programa pide reportar hallazgos de descubrimiento cada día: el miércoles es ese reporte, no el cierre de la semana.</p>
+  <p><strong>Error típico:</strong> llegar con un pitch de producto completo y sin decir qué se comprobó el martes, o tratar el número como un hecho cuando la hoja lo deja marcado como supuesto.</p>
+  <p class="fuente">[FUENTE · agenda de la inmersión, miércoles 9 y viernes 11 · cuadernillo de Nakia, páginas 7–9]</p>
+</details>
+
+<div class="nota">
+  <strong>Checklist de esta noche.</strong>
+  <ul>
+    <li>Las cuatro frases escritas, en español y en la línea de inglés de arriba.</li>
+    <li>Cada número marcado: evidencia (entrevista, dato) o supuesto.</li>
+    <li>Una persona designada para hablar. Otra para anotar la pregunta.</li>
+    <li>Si no sabes si vas por MIET o por Ciencia de Datos, preguntarlo en el desayuno de las 8:00. La tarde se separa a las 13:30.</li>
+    <li>Zapatos cerrados. El miércoles hay tour de campus y el pronóstico trae lluvia.</li>
+  </ul>
+</div>
+
+<h2 id="miercoles">3 · Miércoles 9</h2>
+<p>Lugar base: Centergy, 75 Fifth Street NW. Llega a las 8:00. En Estados Unidos «a la hora» significa 5 a 10 minutos antes: las reuniones empiezan y terminan como están escritas.</p>
+<table>
+  <thead><tr><th>Hora</th><th>Qué pasa</th><th>Con quién / dónde</th><th>Tu trabajo</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>8:00–8:15</td>
+      <td>Desayuno liviano</td>
+      <td>Centergy</td>
+      <td>Llegar. Confirmar el track.</td>
+    </tr>
+    <tr>
+      <td>8:15–8:30</td>
+      <td>Bienvenida, repaso y agenda</td>
+      <td>Vivi Montenegro, Brandy Nagel, Xinying Lin</td>
+      <td>Escuchar. No es la presentación.</td>
+    </tr>
+    <tr>
+      <td>8:30–9:15</td>
+      <td>Habilidades de presentación y presentaciones de equipo</td>
+      <td>Brandy y Vivi</td>
+      <td>Decir las cuatro frases. Anotar la pregunta que devuelvan.</td>
+    </tr>
+    <tr>
+      <td>9:15–9:45</td>
+      <td>Liderazgo en startups</td>
+      <td>Alex Rhodeen</td>
+      <td>Escuchar. Alex evalúa y conecta startups de cadena de suministro; cofundó Kanga, que compró GEODIS.</td>
+    </tr>
+    <tr>
+      <td>9:45–9:55</td>
+      <td>Pausa</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>9:55–12:00</td>
+      <td>Tour AMBASSADOR, con parada en el edificio Chris Klaus</td>
+      <td>Campus</td>
+      <td>Caminar. Zapatos cerrados. No hay número de calle en la agenda para Klaus: el grupo sale junto.</td>
+    </tr>
+    <tr>
+      <td>12:00–13:30</td>
+      <td>Almuerzo</td>
+      <td>Georgia Tech Hotel, 800 Spring St NW</td>
+      <td>Mismo barrio que Centergy. El hotel está a la vuelta.</td>
+    </tr>
+    <tr>
+      <td>13:30–15:30</td>
+      <td><span class="rol r-decide">MIET</span> Buenas prácticas de gestión de la innovación</td>
+      <td>Andy Helm (GaMEP), Centergy</td>
+      <td>Te quedas en el mismo edificio. Andy trabaja liderazgo, cultura y crecimiento de empresas; también emprendió.</td>
+    </tr>
+    <tr>
+      <td>13:30–14:30</td>
+      <td><span class="rol r-dato">Ciencia de Datos</span> Industria 4.0</td>
+      <td>Andrew Krejci (GaMEP)</td>
+      <td>Escuchar cómo una planta usa monitoreo de activos, RA/RV, manufactura aditiva y robots colaborativos. Después hay que salir hacia CODA.</td>
+    </tr>
+    <tr>
+      <td>14:30–15:30</td>
+      <td><span class="rol r-dato">Ciencia de Datos</span> Tour del AI Institute for Advances in Optimization</td>
+      <td>CODA, 756 West Peachtree St NW</td>
+      <td>El bloque incluye el regreso a Centergy. A las 15:30 hay que estar de vuelta.</td>
+    </tr>
+    <tr>
+      <td>15:30–17:00</td>
+      <td>Trabajo de equipo en descubrimiento de clientes</td>
+      <td>Brandy Nagel, Centergy, los dos tracks</td>
+      <td>Convertir lo que escuchaste en la mañana en la siguiente entrevista. Anota dos supuestos por probar.</td>
+    </tr>
+  </tbody>
+</table>
+<p>Después de las 17:00 el programa termina. La planilla de eventos sueltos marca un partido de básquetbol de Georgia Tech contra Citadel en el McCamish Pavilion, 965 Fowler St NW: gratis, con reserva, sin hora. No reemplaza la jornada.</p>
+<p>El miércoles se espera lluvia. Máximas de la semana 13–18 °C, mínimas 4–9 °C. Capas: adentro y afuera no está la misma temperatura.</p>
+
+<h2 id="jueves">4 · Jueves 10</h2>
+<p>La mañana no empieza en el mismo lugar. A las 10:00 los dos tracks tienen que estar en el Invention Studio.</p>
+<table>
+  <thead><tr><th>Hora</th><th>Qué pasa</th><th>Dónde</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>8:15–9:15</td>
+      <td><span class="rol r-decide">MIET</span> Encuentro en el Georgia Tech Manufacturing Institute</td>
+      <td>555 14th St NW</td>
+    </tr>
+    <tr>
+      <td>8:20</td>
+      <td><span class="rol r-dato">Ciencia de Datos</span> Encuentro</td>
+      <td>Centergy, 75 Fifth Street NW. No es a las 8:00.</td>
+    </tr>
+    <tr>
+      <td>8:30–9:00</td>
+      <td><span class="rol r-dato">Ciencia de Datos</span> Traslado</td>
+      <td>Hacia Rogues Gallery</td>
+    </tr>
+    <tr>
+      <td>9:00–9:50</td>
+      <td><span class="rol r-dato">Ciencia de Datos</span> Tour Rogues Gallery</td>
+      <td>801 Atlantic Dr NW, afuera del College of Computing</td>
+    </tr>
+    <tr>
+      <td>10:00–12:00</td>
+      <td><span class="rol r-aprende">Los dos</span> Prototipado para la innovación, Amit Jariwala</td>
+      <td>Invention Studio, 801 Ferst Dr. Amit dirige ese taller, que funciona con estudiantes voluntarios, y el Capstone Design Expo.</td>
+    </tr>
+    <tr>
+      <td>12:00–13:30</td>
+      <td>Almuerzo</td>
+      <td>Georgia Tech Hotel, 800 Spring St NW</td>
+    </tr>
+    <tr>
+      <td>13:30–13:45</td>
+      <td>Traslado</td>
+      <td>De vuelta a Centergy</td>
+    </tr>
+    <tr>
+      <td>13:45–14:30</td>
+      <td><span class="rol r-aprende">Los dos</span> Presentaciones de equipo</td>
+      <td>Brandy y Vivi, Centergy. Es el reporte del día, no el panel del viernes.</td>
+    </tr>
+    <tr>
+      <td>14:30–15:45</td>
+      <td><span class="rol r-aprende">Los dos</span> Actividad de pensamiento de diseño, Orange Juice</td>
+      <td>Brandy Nagel. La agenda no trae el guion de la actividad: llega con el cliente y el problema ya dichos en voz alta.</td>
+    </tr>
+    <tr>
+      <td>16:00–17:00</td>
+      <td><span class="rol r-decide">MIET</span> Tour de Tech Square, con Brandy<br><span class="rol r-dato">Ciencia de Datos</span> Institute for Matter and Systems</td>
+      <td>Datos: Marcus Nanotechnology, 345 Ferst Drive NW</td>
+    </tr>
+  </tbody>
+</table>
+<div class="peligro">
+  Ciencia de Datos termina Rogues Gallery a las 9:50 y el prototipado empieza a las 10:00 en el Invention Studio, 801 Ferst Dr. El reloj de la agenda deja diez minutos. No te quedes conversando a la salida del tour.
+</div>
+<p>La planilla de eventos de la ciudad no marca nada el jueves.</p>
+
+<h2 id="viernes">5 · Viernes 11, el pitch</h2>
+<p>Este día no se separan los tracks. El panel dura 50 minutos para todos los equipos (11:10–12:00). Prepara algo que se pueda decir en pocos minutos y que se pueda cortar: la agenda no reparte los minutos por equipo.</p>
+<table>
+  <thead><tr><th>Hora</th><th>Qué pasa</th><th>Para qué te sirve</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>8:00–8:15</td>
+      <td>Desayuno, Centergy</td>
+      <td>Llegar antes.</td>
+    </tr>
+    <tr>
+      <td>8:15–8:30</td>
+      <td>Repaso, Vivi y Brandy</td>
+      <td>Escuchar cambios de último minuto.</td>
+    </tr>
+    <tr>
+      <td>8:30–9:15</td>
+      <td>El arte del pitch, Brandy Nagel</td>
+      <td>Ahí está el método. No lo reemplaces por un esquema traído de otra parte.</td>
+    </tr>
+    <tr>
+      <td>9:15–10:30</td>
+      <td>Posicionar la startup para una adquisición, y pitch a clientes e inversionistas, Alfredo Nárez</td>
+      <td>Alfredo enseña en EI2 y fundó Pre-Conscious AI. La sesión junta al comprador de la empresa y al cliente que paga.</td>
+    </tr>
+    <tr>
+      <td>10:30–11:00</td>
+      <td>Preparación y coaching, Brandy, Alfredo y Vivi</td>
+      <td>Corregir la frase, no inventar una lámina nueva.</td>
+    </tr>
+    <tr>
+      <td>11:00–11:10</td>
+      <td>Pausa</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11:10–12:00</td>
+      <td>Presentación final ante el panel</td>
+      <td>Brandy, Alfredo y Vivi. Este es el cierre.</td>
+    </tr>
+    <tr>
+      <td>12:00–12:30</td>
+      <td>Retroalimentación, pasos siguientes y encuesta</td>
+      <td>Anotar lo que dijeron, no defenderte.</td>
+    </tr>
+    <tr>
+      <td>12:30–12:45</td>
+      <td>Foto de grupo</td>
+      <td>Vivi y Brandy.</td>
+    </tr>
+    <tr>
+      <td>12:45–14:15</td>
+      <td>Almuerzo de cierre. Termina el programa.</td>
+      <td>Hotel, 800 Spring St NW.</td>
+    </tr>
+  </tbody>
+</table>
+<div class="tension">
+  <strong>Andamio para ensayar, no la lámina de Brandy.</strong> El viernes a las 8:30 ella enseña el pitch. Hasta entonces puedes ordenar lo que ya tienes así: cliente y quién paga, problema con el número y su fuente, qué se comprobó en la semana, qué sigue siendo supuesto, y el paso que pedirías. Si Brandy propone otro orden, manda el de ella.
+</div>
+<p>El viernes hay chubascos en el pronóstico. Tres eventos de la ciudad chocan con el almuerzo de cierre y no son parte del programa: ATDC Feedback Fridays a las 12:00 (ATDC, segundo piso del mismo edificio de Centergy), Coffee with a CEO a las 12:00 (504 Fair Street SW) y Pitch Practice a las 13:00 (Atlanta Tech Village, Buckhead).</p>
+
+<p><strong>Si el jueves y el viernes no coinciden con una lámina de noviembre, ¿cuál horario usas?</strong></p>
+<details class="resp">
+  <summary>Respuesta correcta y cómo se resuelve</summary>
+  <p><strong>Respuesta:</strong> el de la agenda del paquete de bienvenida de esta semana.</p>
+  <p><strong>Resolución:</strong> la orientación del 2 de noviembre dice que la agenda puede cambiar. El PDF de la semana es posterior y nombra horas, salas y personas. La mañana del miércoles coincide en los dos documentos (8:30, presentaciones). Las tardes no. Cuando choquen, manda el PDF de la semana.</p>
+  <p><strong>Error típico:</strong> ir a las 13:30 a una sala que solo aparece en la lámina de noviembre, o tratar un evento opcional de la ciudad como si fuera clase.</p>
+  <p class="fuente">[FUENTE · agenda del paquete de bienvenida · orientación del 2 de noviembre, aviso de que la agenda puede cambiar]</p>
+</details>
+
+<h2 id="nakia">6 · Lo que el taller de Nakia te deja para hablar</h2>
+<p>El martes Nakia Melecio (VentureLab, ScaleUp Lab) dio el cuadernillo <em>Models for Startup Funding</em>. Aunque esa sesión ya pasó, el miércoles y el viernes se hablan con ese lenguaje. Nakia acompaña a equipos que salen de investigación universitaria a conseguir capital. El cuadernillo separa dos tareas de quince minutos.</p>
+
+<h3>Hito o actividad</h3>
+<p>Un hito que le importa a quien financia produce evidencia: un prototipo probado en terreno, un piloto pagado, un permiso regulatorio, ventas que se repiten. «Terminar el prototipo» no alcanza: hay que decir qué prueba y ante quién. Cada hito lleva fecha, costo (personas incluidas, más un margen) y meses. El equipo anota los dos próximos, no la visión a cinco años.</p>
+<p>Después el equipo se ubica en una columna de hoy, no en la columna que quisiera: pequeño negocio, organización sin fines de lucro, investigación, venture que busca utilidad, o venture de crecimiento. El cuadernillo pregunta si estás pidiendo plata como una columna que todavía no eres. Capital de riesgo, en esa grilla, calza con la columna de crecimiento, no con un equipo que aún está en investigación.</p>
+
+<h3>Quién pagaría ese hito</h3>
+<p>Para el primer hito se mira si cada tipo de financista lo pagaría (sí o no), si la motivación calza alto, medio o bajo, y qué te cuesta a ti: propiedad, interés, reportes o tiempo. La lista del cuadernillo: concursos, fundaciones, subsidios de gobierno (incluye SBIR/STTR), familia y amigos, crowdfunding, aceleradoras, ángeles, capital de riesgo, corporate venture, bancos y deuda, inversionistas de impacto, y clientes (ingreso o piloto pagado).</p>
+<p>Al cierre se elige una fuente principal, un plan B, un beneficio que no es plata, y una mezcla que suma cien: subsidio, deuda, equity e ingreso. Una fuente que no calza se tacha. El cuadernillo lo pide explícito.</p>
+<table class="simb">
+  <thead><tr><th>Tipo</th><th>Qué te cuesta</th><th>Qué esperan</th><th>Cuándo devuelves</th></tr></thead>
+  <tbody>
+    <tr><td>Subsidio</td><td>Bases, plazos, reportes</td><td>Cumplir y mostrar impacto</td><td>No se devuelve</td></tr>
+    <tr><td>Deuda</td><td>Interés</td><td>Capital más interés</td><td>Empieza pronto</td></tr>
+    <tr><td>Equity</td><td>Un porcentaje de la empresa</td><td>Una salida con ganancia</td><td>Cuando hay un evento de liquidez</td></tr>
+  </tbody>
+</table>
+
+<h3>Cinco palancas de dinero, para un solo cliente</h3>
+<p>Se nombra un cargo en un tipo de organización. Si no puedes nombrar a una persona con ese trabajo, el cliente sigue siendo un mercado. Quién paga y quién usa pueden ser distintos. De las cinco palancas se marcan las dos más fuertes, y cada número se marca como evidencia o supuesto.</p>
+<table>
+  <thead><tr><th>Palanca</th><th>La pregunta</th><th>Ejemplo del cuadernillo</th></tr></thead>
+  <tbody>
+    <tr><td>$ Spent</td><td>¿Cuánto pagan hoy por resolverlo?</td><td>Madres que gastan unos $300 en seis sostenes</td></tr>
+    <tr><td>$ Lost</td><td>¿Cuánto pierden por no resolverlo?</td><td>Un packing de manzanas pierde $1,2 millones al año</td></tr>
+    <tr><td>$ Saved</td><td>¿Cuánto ahorrarían con ustedes?</td><td>Dos sostenes de $75 ahorran $150</td></tr>
+    <tr><td>$ Switching</td><td>¿Cuánto les cuesta cambiarse?</td><td>Un motor que ya costó entre $6.000 y $20.000 es costo hundido</td></tr>
+    <tr><td>$ Available</td><td>¿Tienen la plata, les alcanza?</td><td>Un reembolso de $582 frente a $315 que gastan hoy</td></tr>
+  </tbody>
+</table>
+<p>Esos ejemplos son del cuadernillo, no de tu proyecto. La frase del miércoles usa tus dos palancas, con la fuente al lado.</p>
+
+<h3>La matriz y las señales de que la comparación está mal</h3>
+<p>Las filas son beneficios que el cliente nombró, con una métrica, no funciones que al equipo le gustan. Las columnas: ustedes, seguir como están (el status quo), un competidor directo y un sustituto. Al menos una celda propia se marca como debilidad. El status quo entra siempre: «no hacer nada» es la alternativa real.</p>
+<ul>
+  <li>Una fila que es una función («usa IA») y no un beneficio.</li>
+  <li>Puntos o checks sin números.</li>
+  <li>Ganar todas las filas.</li>
+  <li>Competidor sin nombre («competidor A»).</li>
+  <li>Un número sin fuente.</li>
+</ul>
+<p>El cuadernillo cierra el segundo taller con dos supuestos para la próxima entrevista. Eso es exactamente el trabajo de las 15:30 del miércoles con Brandy.</p>
+
+<h3>Tamaño de una ronda, ejemplo ilustrativo</h3>
+<p>Tamaño de la ronda = costo de llegar al próximo hito + un colchón de 3 a 6 meses para levantar la siguiente. El cuadernillo muestra una cuenta de ejemplo, no una recomendación para tu equipo:</p>
+<div class="ecu">
+  <div class="f">ronda = costo del hito + ~25% &nbsp;·&nbsp; dilución = ronda ÷ valoración</div>
+  <p>En el ejemplo: $1,15 millones para el hito, unos $0,29 millones de colchón, ronda de $1,5 millones. Con un tope de $12 millones, la dilución es 12,5%. La quema mensual del ejemplo queda cerca de $83.000. El cuadernillo pide empezar a levantar al menos seis meses antes de necesitar la plata, y mirar si una parte puede venir de subsidio, ingreso o un socio en vez de equity.</p>
+</div>
+<div class="nota">
+  El mismo cuadernillo trae cifras de mercado de 2026 y les pone encima «verificar antes de levantar capital»: el trato estándar de Y Combinator, la inversión de Techstars al aceptar, el porcentaje de pre-seed en SAFE según Carta, una dilución típica de seed cerca del 20%, el cheque mediano de un ángel, y la reautorización de SBIR/STTR hasta el 30 de septiembre de 2031. No las cites el viernes como si las hubieras medido tú.
+</div>
+
+<h2 id="ingles">7 · Inglés mínimo de la semana</h2>
+<p>El glosario oficial del portal (<em>Startup Glossary Lexicon Spanish and English 2024</em>) todavía no está en esta página. Esto alcanza para hablar y para pedir que repitan.</p>
+<table class="simb">
+  <thead><tr><th>Si necesitas decir</th><th>Dilo así</th></tr></thead>
+  <tbody>
+    <tr><td>De dónde vienes</td><td>We are a team from Universidad de Concepción, Chile.</td></tr>
+    <tr><td>El objetivo de desarrollo</td><td>Our project is tied to SDG [número]: [nombre].</td></tr>
+    <tr><td>Es un supuesto</td><td>This is an assumption. We have not verified it yet.</td></tr>
+    <tr><td>Salió de una entrevista</td><td>We heard this in an interview on Tuesday.</td></tr>
+    <tr><td>Paga uno y lo usa otro</td><td>The person who pays is not the person who uses it.</td></tr>
+    <tr><td>Seguir como están</td><td>Compared with doing nothing, the status quo.</td></tr>
+    <tr><td>No sabes</td><td>We still do not know [Y]. Our next step is to ask [role].</td></tr>
+    <tr><td>Que repitan</td><td>Could you say that again, more slowly?</td></tr>
+    <tr><td>En un tour</td><td>What should we pay attention to here?</td></tr>
+    <tr><td>Separación de tracks</td><td>Data Science goes to CODA. MIET stays at Centergy.</td></tr>
+  </tbody>
+</table>
+<p>Preguntas que el cuadernillo entrena y que un panel puede hacer: ¿quién paga? ¿Quién lo dice? ¿Eso es un hito o una actividad? ¿Por qué dejarían lo que ya hacen?</p>
+
+<h2 id="lugares">8 · Dónde está cada cosa</h2>
+<p>La agenda no publica minutos de caminata. Sí publica traslados con hora de inicio y de fin: cuando hay que moverse, el bloque ya lo dice. Hay dos zonas.</p>
+<div class="panel">
+  <p><strong>Tech Square, el mismo barrio.</strong> Centergy (75 Fifth Street NW), el hotel (800 Spring St NW), CODA (756 West Peachtree St NW) y ATDC (segundo piso del edificio de Centergy). El desayuno, el almuerzo y las clases conjuntas viven aquí.</p>
+  <p><strong>Campus, hay que trasladarse.</strong> Invention Studio (801 Ferst Dr), Kendeda (422 Ferst Dr NW), Institute for Matter and Systems en Marcus Nanotechnology (345 Ferst Dr), Georgia Tech Manufacturing Institute (555 14th St NW), Rogues Gallery (801 Atlantic Dr, afuera del College of Computing) y McCamish Pavilion (965 Fowler St NW).</p>
+</div>
+<p>El martes por la tarde, que ya pasó, MIET fue al Invention Studio y Ciencia de Datos al Kendeda. El jueves los dos vuelven al Invention Studio a las 10:00. El miércoles, Ciencia de Datos va a CODA y vuelve a Centergy antes de las 15:30.</p>
+
+<h2 id="personas">9 · Quién es quién, en una frase</h2>
+<table>
+  <thead><tr><th>Persona</th><th>Para qué la vas a ver</th></tr></thead>
+  <tbody>
+    <tr><td>Viviana Montenegro</td><td>EI2 Global. Abre los días y está en las presentaciones y en el panel. Correo: <a href="mailto:viviana.montenegro@innovate.gatech.edu">viviana.montenegro@innovate.gatech.edu</a></td></tr>
+    <tr><td>Brandy Nagel</td><td>Facultad de EI2. Canvas, descubrimiento de clientes, presentaciones, prototipado de diseño y el arte del pitch. Correo: <a href="mailto:brandy.nagel@innovate.gatech.edu">brandy.nagel@innovate.gatech.edu</a></td></tr>
+    <tr><td>Xinying Lin</td><td>EI2 Global, programas de transferencia y comercialización. Está en los repasos de martes y miércoles. Correo: <a href="mailto:xinying.lin@innovate.gatech.edu">xinying.lin@innovate.gatech.edu</a></td></tr>
+    <tr><td>Alfredo Nárez</td><td>Lunes (errores de startups, futuro de la IA), martes (conocer al cliente) y viernes (adquisición y pitch a clientes e inversionistas). Fundador de Pre-Conscious AI.</td></tr>
+    <tr><td>Alex Rhodeen</td><td>Martes, panel de fundadores. Miércoles, liderazgo. Startups de cadena de suministro.</td></tr>
+    <tr><td>Nakia Melecio</td><td>Martes, financiamiento. VentureLab. El cuadernillo de la sección 6 es el de esa sesión.</td></tr>
+    <tr><td>Andy Helm</td><td>Miércoles tarde, solo MIET. GaMEP, liderazgo y crecimiento.</td></tr>
+    <tr><td>Andrew Krejci</td><td>Miércoles tarde, solo Ciencia de Datos. Industria 4.0 en planta.</td></tr>
+    <tr><td>Amit Jariwala</td><td>Jueves 10:00–12:00, los dos tracks. Invention Studio.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="practico">10 · Ropa, llegada y emergencia</h2>
+<ul>
+  <li>Vestimenta de la semana: business casual. Zapatos cómodos y cerrados. Tarjeta de presentación en papel o digital. Un documento de identidad.</li>
+  <li>El campus no permite fumar ni ningún producto de tabaco. No hay zona habilitada.</li>
+  <li>Desde el aeropuerto: un shuttle gratis, en el nivel de llegadas de la terminal internacional, lleva a la terminal doméstica. MARTA está entre los reclamos de equipaje norte y sur. Un viaje cuesta 2,50 dólares más 1 dólar del boleto. Uber o Lyft, desde unos 35 dólares.</li>
+  <li>Cursos de uno a cinco días no piden visa de estudiante. La orientación recomienda confirmar en el consulado si corresponde una visa de turista B-2. Si ya estás en Atlanta, este punto ya quedó atrás.</li>
+  <li>Emergencia: 911. Policía de Georgia Tech: 404-894-2500.</li>
+</ul>
+<details>
+  <summary>Dónde comer, a pasos de Centergy</summary>
+  <p>Barato, en la misma cuadra o en CODA: Subway y Gyro Bros (1–10 dólares). Waffle House, Ray's New York Pizza, Boho Taco, Zoe Tacos, Moe's, Tin Drum, Sankranti, Asian Fusion, Fry &amp; Fork, Poke Burri, Aviva by Kameel y Humble Mumble, casi todos entre 10 y 20 dólares.</p>
+  <p>Mesa: Tech Square Tavern en el hotel (20–30), Momonoki y Nova II (20–30). Cena más cara: Nagomiya y Park 27 (30–50).</p>
+  <p>A unos diez minutos en auto, El Viñedo Local tiene empanadas, ceviche y sándwiches sudamericanos. El hueco real para salir es el miércoles después de las 17:00 y el viernes después de las 14:15.</p>
+</details>
+
+<h2 id="ya-paso">11 · Lunes 7 y martes 8, para no perder el hilo</h2>
+<details>
+  <summary>Lunes 7</summary>
+  <table>
+    <thead><tr><th>Hora</th><th>Qué</th></tr></thead>
+    <tbody>
+      <tr><td>8:00–8:30</td><td>Desayuno y bienvenida, Vivi, Centergy</td></tr>
+      <tr><td>8:30–9:00</td><td>Actividad Half Baked, Brandy</td></tr>
+      <tr><td>9:00–10:30</td><td>Business Model Canvas y presentación de equipo, Brandy</td></tr>
+      <tr><td>10:50–12:00</td><td>Descubrimiento de clientes, Alfredo, y foto de grupo</td></tr>
+      <tr><td>12:15–13:30</td><td>Almuerzo en el hotel</td></tr>
+      <tr><td>13:45–15:30</td><td>Errores comunes de las startups, y el futuro de la IA, Alfredo</td></tr>
+      <tr><td>16:00–18:00</td><td>Capstone Design Expo, McCamish Pavilion, 965 Fowler St NW</td></tr>
+    </tbody>
+  </table>
+</details>
+<details>
+  <summary>Martes 8</summary>
+  <table>
+    <thead><tr><th>Hora</th><th>Qué</th></tr></thead>
+    <tbody>
+      <tr><td>8:00–9:10</td><td>Desayuno, repaso y presentaciones de equipo</td></tr>
+      <tr><td>9:15–10:00</td><td>Panel de fundadores, Alex Rhodeen</td></tr>
+      <tr><td>10:15–12:15</td><td>Inversión: diez pasos para evaluar un venture, Nakia Melecio. El cuadernillo de la sección 6 es de esta sesión.</td></tr>
+      <tr><td>12:15–13:30</td><td>Almuerzo en el hotel</td></tr>
+      <tr><td>13:45–15:30</td><td>Conocer al cliente y trabajo de equipo, Alfredo. Esto es lo que se cuenta el miércoles a las 8:30.</td></tr>
+      <tr><td>16:00–17:00</td><td>MIET: Invention Studio, 801 Ferst Dr. Ciencia de Datos: Kendeda, 422 Ferst Dr NW.</td></tr>
+    </tbody>
+  </table>
+</details>
+
+<footer>
+  Horarios: agenda del paquete de bienvenida, Innovation Ecosystem Immersion Week, 7–11 de diciembre de 2026.
+  Clima, ropa, MARTA y contactos: orientación del 30 de noviembre de 2026.
+  Pre-trabajo y aviso de que la agenda puede cambiar: orientación del 2 de noviembre de 2026.
+  Financiamiento: cuadernillo Models for Startup Funding, Nakia Melecio, ScaleUp Lab.
+  No incluye el enlace del grupo de WhatsApp. El glosario oficial del portal sigue pendiente.
+  Generado con el template de Datito · página para leer en el celular · 8 de diciembre de 2026.
+</footer>
+</main>
+</body>
+</html>

@@ -892,6 +892,7 @@ distinguir conceptos vecinos, calcular a mano e interpretar el resultado
 <a class="boton alt" id="seguir" href="#curso-clases">Seguir donde quedé</a>
 <a class="boton alt" href="#repaso">Repaso del certamen</a>
 <a class="boton alt" href="#desafios">Desafío aplicado</a>
+<a class="boton alt" href="#inmersion">Inmersión GT</a>
 <a class="boton alt" href="#dudas">Dudas resueltas</a></p>
 <p>Tu avance (marcas de «Terminé esta clase» en este navegador): <b id="avance">0</b> de
 <b id="total-clases">{len(CURSO["con_visual"])}</b> clases disponibles.</p>
@@ -931,6 +932,10 @@ una diferencia es real o es ruido</td><td>Train / validation / test · Generaliz
 sorteo de bolillas?</a></td><td>Separar un sesgo de una predicción, calcular cuántas observaciones hacen falta para
 ver un efecto y exigir una línea base antes de creerle a un modelo</td><td>Train / validation / test ·
 Generalización · Overfitting y underfitting</td></tr></table>
+
+<h2 id="inmersion">Inmersión Georgia Tech, diciembre 2026</h2>
+<p>Programa de la semana en Atlanta (EDEV-8003P). No entra al certamen de Fundamentos.</p>
+<p><a href="{desde_visual("gatech/EDEV-8003P/guia.html")}">Horario, qué decir el miércoles a las 8:30 y el taller de financiamiento</a></p>
 
 <h2 id="glosario">0c · Glosario del curso</h2>
 <p>{glosario_n} términos en orden alfabético, cada uno con su definición, la clase donde se enseña y su

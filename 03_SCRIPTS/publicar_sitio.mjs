@@ -30,6 +30,7 @@ const PORTADA = "01_CONCEPTOS/visual/00_index.html";
 const DESAFIOS = [
   ["13_KAGGLE/caso_kaggle_gemma4/desafio_kaggle_gemma4.html", "desafios/kaggle_gemma4.html"],
   ["14_INVESTIGACION/azar_fisico/azar_fisico.html", "desafios/azar_fisico.html"],
+  ["gatech/EDEV-8003P/guia.html", "desafios/inmersion-gatech.html"],
 ];
 const NAV_INI = "<!-- datito:nav:inicio -->";
 const NAV_FIN = "<!-- datito:nav:fin -->";
