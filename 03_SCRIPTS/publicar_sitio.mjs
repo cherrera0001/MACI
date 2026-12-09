@@ -85,6 +85,10 @@ for (const [desde, hacia] of DESAFIOS) {
   fs.writeFileSync(destino, html.slice(0, i) + nav + html.slice(j));
   reescribir.push([desde, hacia]);
 }
+const conocimiento = path.join(RAIZ, "gatech", "EDEV-8003P", "conocimiento.json");
+if (fs.existsSync(conocimiento)) {
+  fs.copyFileSync(conocimiento, path.join(SALIDA, "desafios", "conocimiento-inmersion.json"));
+}
 for (const archivo of paginas(SALIDA)) {
   let html = fs.readFileSync(archivo, "utf8");
   let cambio = false;
